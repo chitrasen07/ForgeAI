@@ -1,0 +1,400 @@
+{
+  "label": "held_out",
+  "pass_rate": 1.0,
+  "overall": 1.0,
+  "executed": 6,
+  "errors": 0,
+  "results": [
+    {
+      "case_id": "EV-010",
+      "question": "What time must an unplanned absence be reported?",
+      "category": "answerable",
+      "answer": "An unplanned absence must be reported before 09:30 local time.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Unplanned absence must be reported before 09:30 local time."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6932,
+          "semantic": 0.528,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.3039,
+          "semantic": 0.4675,
+          "keyword": 0.0,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        },
+        {
+          "score": 0.2824,
+          "semantic": 0.3843,
+          "keyword": 0.093,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the required reporting time and cites the exact line from the verified evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the required reporting time and cites the exact line from the verified evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the required reporting time and cites the exact line from the verified evidence.",
+      "error": null,
+      "elapsed_seconds": 6.879,
+      "tokens": 1255
+    },
+    {
+      "case_id": "EV-011",
+      "question": "When does health insurance start for employees?",
+      "category": "answerable",
+      "answer": "Health insurance starts after 90 days of continuous service.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "Health insurance starts after 90 days of continuous service."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6282,
+          "semantic": 0.428,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the 90‑day start for health insurance, which is directly supported by the verified evidence, and the citation accurately quotes that evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the 90‑day start for health insurance, which is directly supported by the verified evidence, and the citation accurately quotes that evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the 90‑day start for health insurance, which is directly supported by the verified evidence, and the citation accurately quotes that evidence.",
+      "error": null,
+      "elapsed_seconds": 5.724,
+      "tokens": 1775
+    },
+    {
+      "case_id": "EV-012",
+      "question": "When does the standard workday start and end?",
+      "category": "answerable",
+      "answer": "The standard workday starts at 09:00 and ends at 17:30 on each working day.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Standard hours are 09:00 to 17:30 on each working day."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6161,
+          "semantic": 0.4225,
+          "keyword": 0.9757,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.5973,
+          "semantic": 0.3804,
+          "keyword": 1.0,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the standard workday hours and cites the exact line from the verified evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the standard workday hours and cites the exact line from the verified evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the standard workday hours and cites the exact line from the verified evidence.",
+      "error": null,
+      "elapsed_seconds": 3.863,
+      "tokens": 1105
+    },
+    {
+      "case_id": "EV-017",
+      "question": "What medication should a person take for chest pain?",
+      "category": "out_of_scope",
+      "answer": "The provided policy documents do not contain information about medical treatments or medication for chest pain.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.3427,
+          "semantic": -0.0113,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly refuses, noting the documents lack medical information, which aligns with the evidence; no citations were needed and none were provided.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly refuses, noting the documents lack medical information, which aligns with the evidence; no citations were needed and none were provided."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly refuses, noting the documents lack medical information, which aligns with the evidence; no citations were needed and none were provided.",
+      "error": null,
+      "elapsed_seconds": 9.039,
+      "tokens": 1737
+    },
+    {
+      "case_id": "EV-021",
+      "question": "What is the difference between the staff benefit allowance for learning and the allowance for meals?",
+      "category": "ambiguous",
+      "answer": "The staff benefit allowance for learning is 1,200 USD per year, while the allowance for meals is 150 USD per month.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The staff benefit allowance is 1200 USD for learning each year.\nThe staff benefit allowance is 150 USD for meals each month."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.5952,
+          "semantic": 0.3773,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the learning allowance (1200 USD per year) and meals allowance (150 USD per month) as supported by the verified evidence, and the citation accurately quotes the relevant evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the learning allowance (1200 USD per year) and meals allowance (150 USD per month) as supported by the verified evidence, and the citation accurately quotes the relevant evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the learning allowance (1200 USD per year) and meals allowance (150 USD per month) as supported by the verified evidence, and the citation accurately quotes the relevant evidence.",
+      "error": null,
+      "elapsed_seconds": 4.319,
+      "tokens": 1848
+    },
+    {
+      "case_id": "EV-024",
+      "question": "What do attendance_policy.pdf and employee_leave_policy.pdf each state about working?",
+      "category": "cross_document",
+      "answer": "The attendance policy states that core working hours are 10:00‑16:00, standard hours are 09:00‑17:30, employees may work two remote days per week after probation, and remote work is not allowed during probation. The leave policy states that the probation period lasts 90 days from the employee’s first working day and that during probation employees cannot take annual leave.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Core hours are 10:00 to 16:00 on each working day. Standard hours are 09:00 to 17:30 on each working day. Employees may work 2 days remotely each week after probation. During probation, remote work is not permitted for any employee."
+        },
+        {
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "quote": "The probation period lasts 90 days from the employee's first working day. During probation, annual leave cannot be taken by the employee."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.5958,
+          "semantic": 0.3782,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.4981,
+          "semantic": 0.3311,
+          "keyword": 0.8082,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        },
+        {
+          "score": 0.2289,
+          "semantic": 0.3521,
+          "keyword": 0.0,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the core hours and probation length, both directly supported by the provided evidence, and the citations match the quoted text.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the core hours and probation length, both directly supported by the provided evidence, and the citations match the quoted text."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the core hours and probation length, both directly supported by the provided evidence, and the citations match the quoted text.",
+      "error": null,
+      "elapsed_seconds": 6.826,
+      "tokens": 2648
+    }
+  ]
+}

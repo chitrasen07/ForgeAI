@@ -1,0 +1,32 @@
+{
+  "note": "Offline full-table answers for three previously failed catalogue questions. Fact coverage uses the answer text only. The original scorecard, frozen eval set, and optimization log were not modified. These answers state the aggregate, while the frozen facts are catalogue prices, so the 0.6 gate can still fail.",
+  "results": [
+    {
+      "case_id": "EV-002",
+      "question": "How many safety critical parts are listed in the spare parts catalogue?",
+      "answer": "10 rows have safety critical yes.",
+      "passed": false,
+      "coverage": 0.0,
+      "failure": "retrieval_miss",
+      "value": 10
+    },
+    {
+      "case_id": "EV-009",
+      "question": "Which part has the lowest unit price?",
+      "answer": "The lowest unit price is 18 USD for Zinc hull anode.",
+      "passed": false,
+      "coverage": 0.0833,
+      "failure": "retrieval_miss",
+      "value": 18
+    },
+    {
+      "case_id": "EV-010",
+      "question": "Which part is not safety critical?",
+      "answer": "5 rows match safety critical no: Fuel filter element, Lube oil filter, Zinc hull anode, Heat exchanger gasket, Coolant sensor.",
+      "passed": false,
+      "coverage": 0.0,
+      "failure": "retrieval_miss",
+      "value": 5
+    }
+  ]
+}

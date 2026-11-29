@@ -1,0 +1,118 @@
+{
+  "case_id": "EV-012",
+  "question": "Which supplier ships from Rotterdam?",
+  "category": "answerable",
+  "answer": "Supplier SUP-01 ships from Rotterdam.",
+  "refused": false,
+  "citations": [
+    {
+      "document": "supplier_information.pdf",
+      "page": 1,
+      "row": null,
+      "chunk_id": null,
+      "quote": "Supplier SUP-01 accepts payment in 30 days and ships from Rotterdam."
+    }
+  ],
+  "retrieved": [
+    {
+      "score": 0.7055,
+      "semantic": 0.5469,
+      "keyword": 1.0,
+      "chunk_id": "supplier-information-p1-c0",
+      "document": "supplier_information.pdf",
+      "page": 1,
+      "row": null,
+      "excerpt": "Supplier Information.\nNorthwind Fleet Supplier Information.\nSupplier SUP-01 is NorthSea Marine Supplies and holds ISO 9001 certification.\nSupplier SUP-01 accepts payment in 30 days and ships from Rotterdam.\nSupplier SUP-02 is HarborTech Com"
+    },
+    {
+      "score": 0.3911,
+      "semantic": 0.4088,
+      "keyword": 0.3582,
+      "chunk_id": "spare-parts-catalogue-r3",
+      "document": "spare_parts_catalogue.csv",
+      "page": null,
+      "row": 3,
+      "excerpt": "SKU SEA-210 is Mechanical shaft seal in category Pumps with unit price 85 USD from supplier SUP-01, lead time 7 days, minimum order quantity 2, stock port Rotterdam, safety critical yes."
+    },
+    {
+      "score": 0.3895,
+      "semantic": 0.4063,
+      "keyword": 0.3582,
+      "chunk_id": "spare-parts-catalogue-r12",
+      "document": "spare_parts_catalogue.csv",
+      "page": null,
+      "row": 12,
+      "excerpt": "SKU PMP-810 is Bilge pump assembly in category Pumps with unit price 1250 USD from supplier SUP-01, lead time 21 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+    },
+    {
+      "score": 0.3867,
+      "semantic": 0.3998,
+      "keyword": 0.3625,
+      "chunk_id": "spare-parts-catalogue-r16",
+      "document": "spare_parts_catalogue.csv",
+      "page": null,
+      "row": 16,
+      "excerpt": "SKU CLT-220 is Shaft coupling in category Pumps with unit price 175 USD from supplier SUP-01, lead time 10 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+    },
+    {
+      "score": 0.3553,
+      "semantic": 0.3514,
+      "keyword": 0.3625,
+      "chunk_id": "spare-parts-catalogue-r2",
+      "document": "spare_parts_catalogue.csv",
+      "page": null,
+      "row": 2,
+      "excerpt": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+    },
+    {
+      "score": 0.2451,
+      "semantic": 0.3771,
+      "keyword": 0.0,
+      "chunk_id": "procurement-policy-p1-c1",
+      "document": "procurement_policy.pdf",
+      "page": 1,
+      "row": null,
+      "excerpt": "r total is below 500 USD.\nQuotations are filed with the purchase record and kept for the audit year.\nThe requesting engineer confirms the vessel name and the part function before ordering."
+    }
+  ],
+  "tool_calls": [],
+  "scores": {
+    "factual_correctness": 0.7,
+    "groundedness": 1.0,
+    "citation_accuracy": 1.0,
+    "refusal_correctness": 1.0,
+    "output_contract": 1.0,
+    "tool_correctness": 1.0,
+    "overall": 0.95,
+    "passed": false,
+    "failure_category": "prompt_defect",
+    "judge_explanation": "The response correctly states that SUP-01 ships from Rotterdam, which is directly supported by the verified evidence, and the provided citation accurately quotes the relevant passage.",
+    "deterministic": {
+      "fact_coverage": 0.5,
+      "refused": false
+    },
+    "llm": {
+      "factual_correctness": 1.0,
+      "groundedness": 1.0,
+      "citation_accuracy": 1.0,
+      "explanation": "The response correctly states that SUP-01 ships from Rotterdam, which is directly supported by the verified evidence, and the provided citation accurately quotes the relevant passage."
+    }
+  },
+  "passed": false,
+  "failure_category": "prompt_defect",
+  "explanation": "The response correctly states that SUP-01 ships from Rotterdam, which is directly supported by the verified evidence, and the provided citation accurately quotes the relevant passage.",
+  "error": null,
+  "elapsed_seconds": 2.096,
+  "tokens": 2324,
+  "tokens_for_this_case": 2324,
+  "usage": {
+    "prompt_tokens": 2205,
+    "completion_tokens": 242,
+    "total_tokens": 2447,
+    "calls": 3,
+    "cached_calls": 0,
+    "fallback_count": 0,
+    "fallbacks": []
+  },
+  "note": "Single-case resume of procurement EV-012. The original scorecard and held-out file were not modified."
+}

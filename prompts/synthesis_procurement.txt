@@ -1,0 +1,9 @@
+Write a spare-parts catalogue CSV, a supplier information document, and a procurement policy for a fictional vessel operator. Use plain ASCII. Facts must be explicit sentences or catalogue rows.
+
+The catalogue needs 15 maritime parts with sku, name, category, unit_price_usd, supplier_id, lead_time_days, min_order_qty, stock_port, and safety_critical. Use supplier ids SUP-01, SUP-02, and SUP-03. Include SKU IMP-100 as a bronze impeller with unit price 240 USD from SUP-01.
+
+The supplier document must give a different payment period for each supplier: SUP-01 in 30 days from Rotterdam, SUP-02 in 45 days from Hamburg, and SUP-03 in 15 days from Gdansk. State which suppliers hold ISO 9001 certification. SUP-03 does not.
+
+The procurement policy must say a purchase order is required when the order total is above 500 USD, three written quotations are required above 5000 USD, emergency purchases require the Fleet Manager, the currency is USD, the default delivery term is FCA, and safety-critical parts need an inspection certificate.
+
+Phrase the payment sentences and the two approval thresholds in parallel so they can form ambiguous questions. Mention each supplier id in both the catalogue and the supplier document so cross-document questions are supported. Do not mention medication, weather, forecasts, passwords, football, criminal matters, lawsuits, bitcoin, home addresses, or temperature.

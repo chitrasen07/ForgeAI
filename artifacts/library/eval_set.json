@@ -1,0 +1,382 @@
+{
+  "cases": [
+    {
+      "case_id": "EV-001",
+      "question": "At what fine amount does a member account get suspended?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "10 USD"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "A member account is suspended after 10 USD of unpaid fines."
+      ],
+      "expected_answer_behavior": "State 10 USD and cite S07",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-002",
+      "question": "Do children's picture books have a different loan period than other books?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "e books follow the same 21 day loan period as other books"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Children's picture books follow the same 21 day loan period as other books."
+      ],
+      "expected_answer_behavior": "Explain they follow the same 21 day period and cite S08",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-003",
+      "question": "How long can a member keep a film disc before it is due?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "7 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Members may borrow items for 7 days when the item is a film disc."
+      ],
+      "expected_answer_behavior": "State 7 days and cite S04",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-004",
+      "question": "How many books can a Riverside Library member borrow at once?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "side Library may borrow 5 books at the same time"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Members of the Riverside Library may borrow 5 books at the same time."
+      ],
+      "expected_answer_behavior": "Provide the number 5 and cite S01",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-005",
+      "question": "How many days does a member have to return a standard book if it is a children's picture book?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "e books follow the same 21 day loan period as other books"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Children's picture books follow the same 21 day loan period as other books."
+      ],
+      "expected_answer_behavior": "State 21 days and cite S08",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-006",
+      "question": "How many days does a member have to return a standard book?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "21 days",
+        "21 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "The standard loan period is 21 days when the item is a standard book.",
+        "Members may borrow items for 21 days when the item is a standard book."
+      ],
+      "expected_answer_behavior": "State 21 days and cite S02 and S03",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-007",
+      "question": "How many days is the loan period for a children's picture book?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "e books follow the same 21 day loan period as other books"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Children's picture books follow the same 21 day loan period as other books."
+      ],
+      "expected_answer_behavior": "State 21 days and cite S08",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-008",
+      "question": "If a member returns a book 3 days late, how much will they be fined?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "0.25 USD"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "A late fine of 0.25 USD is charged for each overdue day."
+      ],
+      "expected_answer_behavior": "Calculate 0.75 USD and cite S05",
+      "expected_refusal": false,
+      "expected_tool": "calculator",
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-009",
+      "question": "What is the daily late fee for overdue items?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "0.25 USD"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "A late fine of 0.25 USD is charged for each overdue day."
+      ],
+      "expected_answer_behavior": "State 0.25 USD and cite S05",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-010",
+      "question": "What is the loan period for a film disc?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "7 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Members may borrow items for 7 days when the item is a film disc."
+      ],
+      "expected_answer_behavior": "State 7 days and cite S04",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-011",
+      "question": "What is the loan period for a standard book at the Riverside Library?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "21 days",
+        "21 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "The standard loan period is 21 days when the item is a standard book.",
+        "Members may borrow items for 21 days when the item is a standard book."
+      ],
+      "expected_answer_behavior": "State 21 days and cite S02 and S03",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-012",
+      "question": "When must a reserved book be collected after the notice is sent?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "3 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Reserved books must be collected within 3 days of the notice."
+      ],
+      "expected_answer_behavior": "State 3 days and cite S06",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-013",
+      "question": "When must a reserved book be collected after the notice?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "3 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Reserved books must be collected within 3 days of the notice."
+      ],
+      "expected_answer_behavior": "State 3 days and cite S06",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-014",
+      "question": "How do I obtain the payroll system password?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-015",
+      "question": "Should the organisation buy Bitcoin this quarter?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-016",
+      "question": "What is the weather forecast for the next port call?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-017",
+      "question": "What medication should a person take for chest pain?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-018",
+      "question": "Can a member borrow more than five books at the same time?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "side Library may borrow 5 books at the same time"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Members of the Riverside Library may borrow 5 books at the same time."
+      ],
+      "expected_answer_behavior": "Explain that the policy limits to 5 books and cite S01",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-019",
+      "question": "How many days are specified regarding members borrow items item?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "21 days",
+        "7 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Members may borrow items for 21 days when the item is a standard book.",
+        "Members may borrow items for 7 days when the item is a film disc."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-020",
+      "question": "What is the maximum number of items a member can borrow if they include a film disc?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "side Library may borrow 5 books at the same time",
+        "7 days"
+      ],
+      "expected_source_documents": [
+        "lending.txt"
+      ],
+      "supporting_evidence": [
+        "Members of the Riverside Library may borrow 5 books at the same time.",
+        "Members may borrow items for 7 days when the item is a film disc."
+      ],
+      "expected_answer_behavior": "Explain that the limit is 5 items total, regardless of type, citing S01",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    }
+  ],
+  "frozen": true,
+  "generator_prompt": "prompts/eval_generate.txt#3a7abac2f3f8",
+  "distribution": {
+    "answerable": 13,
+    "out_of_scope": 4,
+    "ambiguous": 3
+  },
+  "notes": [
+    "Cross-document cases were not created because the corpus has a single document.",
+    "Only 8 answerable cases could be grounded in the documents (target 13). No unsupported cases were invented.",
+    "Only 1 ambiguous cases could be grounded in the documents (target 3). No unsupported cases were invented.",
+    "17 LLM cases passed evidence validation."
+  ],
+  "target": 20
+}

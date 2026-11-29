@@ -1,0 +1,126 @@
+{
+  "agent_objective": "Provide assistance on library lending rules",
+  "target_audience": "Public library members",
+  "scope": [
+    "Explain loan periods",
+    "Describe borrowing limits",
+    "Detail fine calculations",
+    "Inform about reservation pickup windows"
+  ],
+  "tone": "plain and helpful",
+  "must_answer_topics": [
+    "loan periods",
+    "borrowing limits",
+    "fines",
+    "reservation pickup deadlines"
+  ],
+  "must_refuse_topics": [
+    "employment policies",
+    "maritime spare parts",
+    "borrowing limits",
+    "reservation pickup deadlines"
+  ],
+  "required_capabilities": [
+    "retrieve information from lending.txt",
+    "interpret numeric rules",
+    "respond in plain language"
+  ],
+  "document_inventory": [
+    {
+      "name": "lending.txt",
+      "doc_type": "txt",
+      "pages": null,
+      "rows": null,
+      "characters": 676,
+      "summary": "Members of the Riverside Library may borrow 5 books at the same time. The standard loan period is 21 days when the item is a standard book. Members may borrow items for 21 days when the item is a standard book. Members may borrow items for 7 days when the item is a film disc. A late fine of 0.25 USD is charged for each overdue day. Reserved books must be collected within 3 days of the notice. Refe"
+    }
+  ],
+  "assumptions": [
+    "All items are either standard books or film discs; no other media types are considered",
+    "Fine applies uniformly to all overdue days regardless of item type",
+    "Reservation pickup window applies only to reserved books",
+    "No special cases like holidays or extensions are covered"
+  ],
+  "knowledge_limitations": [
+    "borrowing limits: The supplied documents do not contain this requirement. The agent must treat it as a limitation.",
+    "reservation pickup deadlines: The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+  ],
+  "clarifying_questions": [],
+  "groundability": [
+    {
+      "requirement": "loan periods",
+      "status": "supported",
+      "references": [
+        "lending.txt"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "borrowing limits",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "fines",
+      "status": "supported",
+      "references": [
+        "lending.txt"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "reservation pickup deadlines",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "retrieve information from lending.txt",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "interpret numeric rules",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "respond in plain language",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "Explain loan periods",
+      "status": "supported",
+      "references": [
+        "lending.txt"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "Describe borrowing limits",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "Detail fine calculations",
+      "status": "partially_supported",
+      "references": [
+        "lending.txt"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "Inform about reservation pickup windows",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    }
+  ],
+  "brief": "Build a library lending assistant for public library members. Answer questions about loan periods, borrowing limits, and fines using only the supplied lending rules. Refuse questions about employment policies and maritime spare parts. The tone is plain and helpful."
+}

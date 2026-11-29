@@ -1,0 +1,45 @@
+{
+  "stages": [
+    {
+      "stage": "documents",
+      "detail": "Loaded 3 documents.",
+      "elapsed_seconds": 0.055
+    },
+    {
+      "stage": "requirements",
+      "detail": "Requirements and groundability were saved.",
+      "elapsed_seconds": 0.065
+    },
+    {
+      "stage": "agent",
+      "detail": "Drafted MaritimeProcurementAssistant with tools ['csv_lookup', 'calculator'].",
+      "elapsed_seconds": 8.244
+    },
+    {
+      "stage": "evaluation_set",
+      "detail": "Frozen 24 evaluation cases.",
+      "elapsed_seconds": 8.301
+    },
+    {
+      "stage": "index",
+      "detail": "Index contains 19 chunks.",
+      "elapsed_seconds": 8.342
+    },
+    {
+      "stage": "optimize",
+      "detail": "Stopped: no_improvement.",
+      "elapsed_seconds": 175.996
+    },
+    {
+      "stage": "held_out",
+      "detail": "Held-out pass rate 0.4.",
+      "elapsed_seconds": 495.759
+    },
+    {
+      "stage": "report",
+      "detail": "Scorecard and report were written from executed cases.",
+      "elapsed_seconds": 495.762
+    }
+  ],
+  "output": "D:\\github\\ForgeAI\\artifacts\\procurement"
+}

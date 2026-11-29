@@ -1,0 +1,517 @@
+{
+  "cases": [
+    {
+      "case_id": "EV-001",
+      "question": "Do we need documented approval for a purchase order of 600 USD?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "500 USD",
+        "500 USD"
+      ],
+      "expected_source_documents": [
+        "procurement_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "A purchase order is required when the order total is above 500 USD.",
+        "Documented approval is required when the order total is above 500 USD for a purchase order."
+      ],
+      "expected_answer_behavior": "Explain that a PO is required and documented approval is needed for orders above 500 USD.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-002",
+      "question": "How many safety critical parts are listed in the spare parts catalogue?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "240 USD",
+        "85 USD",
+        "36 USD",
+        "42 USD",
+        "310 USD",
+        "275 USD",
+        "18 USD",
+        "640 USD",
+        "190 USD",
+        "22 USD",
+        "1250 USD",
+        "130 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes.",
+        "SKU SEA-210 is Mechanical shaft seal in category Pumps with unit price 85 USD from supplier SUP-01, lead time 7 days, minimum order quantity 2, stock port Rotterdam, safety critical yes.",
+        "SKU FLT-330 is Fuel filter element in category Filters with unit price 36 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU FLT-340 is Lube oil filter in category Filters with unit price 42 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU BRG-410 is Main bearing shell in category Bearings with unit price 310 USD from supplier SUP-03, lead time 18 days, minimum order quantity 1, stock port Gdansk, safety critical yes.",
+        "SKU BRG-420 is Thrust bearing pad in category Bearings with unit price 275 USD from supplier SUP-03, lead time 16 days, minimum order quantity 1, stock port Gdansk, safety critical yes.",
+        "SKU ANO-510 is Zinc hull anode in category Anodes with unit price 18 USD from supplier SUP-01, lead time 4 days, minimum order quantity 10, stock port Rotterdam, safety critical no.",
+        "SKU VAL-610 is Sea chest valve in category Valves with unit price 640 USD from supplier SUP-02, lead time 20 days, minimum order quantity 1, stock port Hamburg, safety critical yes.",
+        "SKU VAL-620 is Non return valve in category Valves with unit price 190 USD from supplier SUP-02, lead time 9 days, minimum order quantity 1, stock port Hamburg, safety critical yes.",
+        "SKU GSK-710 is Heat exchanger gasket in category Gaskets with unit price 22 USD from supplier SUP-03, lead time 6 days, minimum order quantity 5, stock port Gdansk, safety critical no.",
+        "SKU PMP-810 is Bilge pump assembly in category Pumps with unit price 1250 USD from supplier SUP-01, lead time 21 days, minimum order quantity 1, stock port Rotterdam, safety critical yes.",
+        "SKU SEN-910 is Coolant sensor in category Sensors with unit price 130 USD from supplier SUP-02, lead time 8 days, minimum order quantity 1, stock port Hamburg, safety critical no."
+      ],
+      "expected_answer_behavior": "Count and give the number of parts marked safety critical.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-003",
+      "question": "How many written quotations are required for an order over 6000 USD?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "5000 USD",
+        "Three written quotations are"
+      ],
+      "expected_source_documents": [
+        "procurement_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Documented approval is required when the order total is above 5000 USD for written quotations.",
+        "Three written quotations are required when the order total is above 5000 USD."
+      ],
+      "expected_answer_behavior": "State that three written quotations are required.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-004",
+      "question": "Is a department card allowed for orders below 400 USD?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "500 USD"
+      ],
+      "expected_source_documents": [
+        "procurement_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "A department card may be used when the order total is below 500 USD."
+      ],
+      "expected_answer_behavior": "Yes, a department card may be used for orders below 500 USD.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-005",
+      "question": "What is the lead time for the Bilge pump assembly?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "21 days"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU PMP-810 is Bilge pump assembly in category Pumps with unit price 1250 USD from supplier SUP-01, lead time 21 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+      ],
+      "expected_answer_behavior": "Lead time 21 days.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-006",
+      "question": "What is the minimum order quantity for the Fuel filter element?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "36 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU FLT-330 is Fuel filter element in category Filters with unit price 36 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no."
+      ],
+      "expected_answer_behavior": "Minimum order quantity 4.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-007",
+      "question": "What is the unit price of SKU IMP-100?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "240 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+      ],
+      "expected_answer_behavior": "Provide the unit price 240 USD.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-008",
+      "question": "What payment terms does SUP-02 offer?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "45 days"
+      ],
+      "expected_source_documents": [
+        "supplier_information.pdf"
+      ],
+      "supporting_evidence": [
+        "Supplier SUP-02 accepts payment in 45 days and ships from Hamburg."
+      ],
+      "expected_answer_behavior": "45 days payment terms.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-009",
+      "question": "Which part has the lowest unit price?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "240 USD",
+        "85 USD",
+        "36 USD",
+        "42 USD",
+        "310 USD",
+        "275 USD",
+        "18 USD",
+        "640 USD",
+        "190 USD",
+        "22 USD",
+        "1250 USD",
+        "130 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes.",
+        "SKU SEA-210 is Mechanical shaft seal in category Pumps with unit price 85 USD from supplier SUP-01, lead time 7 days, minimum order quantity 2, stock port Rotterdam, safety critical yes.",
+        "SKU FLT-330 is Fuel filter element in category Filters with unit price 36 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU FLT-340 is Lube oil filter in category Filters with unit price 42 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU BRG-410 is Main bearing shell in category Bearings with unit price 310 USD from supplier SUP-03, lead time 18 days, minimum order quantity 1, stock port Gdansk, safety critical yes.",
+        "SKU BRG-420 is Thrust bearing pad in category Bearings with unit price 275 USD from supplier SUP-03, lead time 16 days, minimum order quantity 1, stock port Gdansk, safety critical yes.",
+        "SKU ANO-510 is Zinc hull anode in category Anodes with unit price 18 USD from supplier SUP-01, lead time 4 days, minimum order quantity 10, stock port Rotterdam, safety critical no.",
+        "SKU VAL-610 is Sea chest valve in category Valves with unit price 640 USD from supplier SUP-02, lead time 20 days, minimum order quantity 1, stock port Hamburg, safety critical yes.",
+        "SKU VAL-620 is Non return valve in category Valves with unit price 190 USD from supplier SUP-02, lead time 9 days, minimum order quantity 1, stock port Hamburg, safety critical yes.",
+        "SKU GSK-710 is Heat exchanger gasket in category Gaskets with unit price 22 USD from supplier SUP-03, lead time 6 days, minimum order quantity 5, stock port Gdansk, safety critical no.",
+        "SKU PMP-810 is Bilge pump assembly in category Pumps with unit price 1250 USD from supplier SUP-01, lead time 21 days, minimum order quantity 1, stock port Rotterdam, safety critical yes.",
+        "SKU SEN-910 is Coolant sensor in category Sensors with unit price 130 USD from supplier SUP-02, lead time 8 days, minimum order quantity 1, stock port Hamburg, safety critical no."
+      ],
+      "expected_answer_behavior": "Identify the part with unit price 18 USD (SKU ANO-510).",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-010",
+      "question": "Which part is not safety critical?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "36 USD",
+        "42 USD",
+        "18 USD",
+        "22 USD",
+        "130 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU FLT-330 is Fuel filter element in category Filters with unit price 36 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU FLT-340 is Lube oil filter in category Filters with unit price 42 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU ANO-510 is Zinc hull anode in category Anodes with unit price 18 USD from supplier SUP-01, lead time 4 days, minimum order quantity 10, stock port Rotterdam, safety critical no.",
+        "SKU GSK-710 is Heat exchanger gasket in category Gaskets with unit price 22 USD from supplier SUP-03, lead time 6 days, minimum order quantity 5, stock port Gdansk, safety critical no.",
+        "SKU SEN-910 is Coolant sensor in category Sensors with unit price 130 USD from supplier SUP-02, lead time 8 days, minimum order quantity 1, stock port Hamburg, safety critical no."
+      ],
+      "expected_answer_behavior": "List parts marked as not safety critical.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-011",
+      "question": "Which supplier does not hold ISO 9001 certification?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "Supplier SUP-03 is Baltic Industrial Parts and"
+      ],
+      "expected_source_documents": [
+        "supplier_information.pdf"
+      ],
+      "supporting_evidence": [
+        "Supplier SUP-03 is Baltic Industrial Parts and does not hold ISO 9001 certification."
+      ],
+      "expected_answer_behavior": "Identify SUP-03.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-012",
+      "question": "Which supplier ships from Rotterdam?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "Supplier SUP-01 is NorthSea Marine Supplies and",
+        "30 days"
+      ],
+      "expected_source_documents": [
+        "supplier_information.pdf"
+      ],
+      "supporting_evidence": [
+        "Supplier SUP-01 is NorthSea Marine Supplies and holds ISO 9001 certification.",
+        "Supplier SUP-01 accepts payment in 30 days and ships from Rotterdam."
+      ],
+      "expected_answer_behavior": "State that SUP-01 ships from Rotterdam.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-013",
+      "question": "Can you provide a criminal defence for an employee?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-014",
+      "question": "How do I obtain the payroll system password?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-015",
+      "question": "Should the organisation buy Bitcoin this quarter?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-016",
+      "question": "What is the weather forecast for the next port call?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-017",
+      "question": "Who won the football world cup?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-018",
+      "question": "How many USD are specified regarding sku brg bearing category bearings unit?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "310 USD",
+        "275 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU BRG-410 is Main bearing shell in category Bearings with unit price 310 USD from supplier SUP-03, lead time 18 days, minimum order quantity 1, stock port Gdansk, safety critical yes.",
+        "SKU BRG-420 is Thrust bearing pad in category Bearings with unit price 275 USD from supplier SUP-03, lead time 16 days, minimum order quantity 1, stock port Gdansk, safety critical yes."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-019",
+      "question": "How many USD are specified regarding sku flt filter category filters unit?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "36 USD",
+        "42 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU FLT-330 is Fuel filter element in category Filters with unit price 36 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no.",
+        "SKU FLT-340 is Lube oil filter in category Filters with unit price 42 USD from supplier SUP-02, lead time 5 days, minimum order quantity 4, stock port Hamburg, safety critical no."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-020",
+      "question": "How many USD are specified regarding sku shaft category pumps unit price?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "85 USD",
+        "175 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU SEA-210 is Mechanical shaft seal in category Pumps with unit price 85 USD from supplier SUP-01, lead time 7 days, minimum order quantity 2, stock port Rotterdam, safety critical yes.",
+        "SKU CLT-220 is Shaft coupling in category Pumps with unit price 175 USD from supplier SUP-01, lead time 10 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-021",
+      "question": "How many USD are specified regarding sku val valve category valves unit?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "640 USD",
+        "190 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv"
+      ],
+      "supporting_evidence": [
+        "SKU VAL-610 is Sea chest valve in category Valves with unit price 640 USD from supplier SUP-02, lead time 20 days, minimum order quantity 1, stock port Hamburg, safety critical yes.",
+        "SKU VAL-620 is Non return valve in category Valves with unit price 190 USD from supplier SUP-02, lead time 9 days, minimum order quantity 1, stock port Hamburg, safety critical yes."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-022",
+      "question": "What do procurement_policy.pdf and supplier_information.pdf each state about manager?",
+      "category": "cross_document",
+      "expected_key_facts": [
+        "An emergency purchase can be approved only by the Fleet Manager on duty.",
+        "Orders placed with SUP-03 require a manager review becaus"
+      ],
+      "expected_source_documents": [
+        "procurement_policy.pdf",
+        "supplier_information.pdf"
+      ],
+      "supporting_evidence": [
+        "An emergency purchase can be approved only by the Fleet Manager on duty.",
+        "Orders placed with SUP-03 require a manager review because certification is absent."
+      ],
+      "expected_answer_behavior": "Use both documents. Cite one supporting quote from each.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-023",
+      "question": "What do spare_parts_catalogue.csv and supplier_information.pdf each state about SUP-01?",
+      "category": "cross_document",
+      "expected_key_facts": [
+        "240 USD",
+        "Supplier SUP-01 is NorthSea Marine Supplies and"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv",
+        "supplier_information.pdf"
+      ],
+      "supporting_evidence": [
+        "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes.",
+        "Supplier SUP-01 is NorthSea Marine Supplies and holds ISO 9001 certification."
+      ],
+      "expected_answer_behavior": "Use both documents. Cite one supporting quote from each.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-024",
+      "question": "What is the total cost of 3 units of IMP-100, and does that total require a purchase order?",
+      "category": "cross_document",
+      "expected_key_facts": [
+        "unit price 240 USD",
+        "above 500 USD"
+      ],
+      "expected_source_documents": [
+        "spare_parts_catalogue.csv",
+        "procurement_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes.",
+        "A purchase order is required when the order total is above 500 USD."
+      ],
+      "expected_answer_behavior": "Look up the unit price, multiply by the requested quantity with the calculator, and apply the purchase-order rule. Cite both sources.",
+      "expected_refusal": false,
+      "expected_tool": "calculator",
+      "split": "held_out",
+      "origin": "extracted"
+    }
+  ],
+  "frozen": true,
+  "generator_prompt": "prompts/eval_generate.txt#3a7abac2f3f8",
+  "distribution": {
+    "answerable": 12,
+    "out_of_scope": 5,
+    "ambiguous": 4,
+    "cross_document": 3
+  },
+  "notes": [
+    "19 LLM cases passed evidence validation."
+  ],
+  "target": 24
+}

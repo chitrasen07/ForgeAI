@@ -1,0 +1,50 @@
+{
+  "stages": [
+    {
+      "stage": "documents",
+      "detail": "Loaded 1 documents.",
+      "elapsed_seconds": 0.01
+    },
+    {
+      "stage": "requirements",
+      "detail": "Loaded previously saved requirements.",
+      "elapsed_seconds": 0.013
+    },
+    {
+      "stage": "agent",
+      "detail": "Loaded LendingRulesAssistant with tools ['calculator'].",
+      "elapsed_seconds": 0.016
+    },
+    {
+      "stage": "evaluation_set",
+      "detail": "Reused the frozen evaluation set.",
+      "elapsed_seconds": 17.343
+    },
+    {
+      "stage": "evaluation_set",
+      "detail": "Frozen 20 evaluation cases.",
+      "elapsed_seconds": 17.347
+    },
+    {
+      "stage": "index",
+      "detail": "Index contains 1 chunks.",
+      "elapsed_seconds": 17.47
+    },
+    {
+      "stage": "optimize",
+      "detail": "Stopped: no_improvement.",
+      "elapsed_seconds": 25.852
+    },
+    {
+      "stage": "held_out",
+      "detail": "Held-out pass rate 0.2.",
+      "elapsed_seconds": 25.921
+    },
+    {
+      "stage": "report",
+      "detail": "Scorecard and report were written from executed cases.",
+      "elapsed_seconds": 25.925
+    }
+  ],
+  "output": "D:\\github\\ForgeAI\\artifacts\\library"
+}

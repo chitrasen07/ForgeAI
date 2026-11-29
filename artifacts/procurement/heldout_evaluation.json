@@ -1,0 +1,528 @@
+{
+  "label": "held_out",
+  "pass_rate": 0.4,
+  "overall": 0.84666,
+  "executed": 5,
+  "errors": 1,
+  "results": [
+    {
+      "case_id": "EV-010",
+      "question": "Which part is not safety critical?",
+      "category": "answerable",
+      "answer": "The provided excerpts do not contain any information about safety criticality of parts, and no catalogue lookup was performed. Therefore I cannot determine which part is not safety critical.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.4531,
+          "semantic": 0.1587,
+          "keyword": 1.0,
+          "chunk_id": "procurement-policy-p1-c1",
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "r total is below 500 USD.\nQuotations are filed with the purchase record and kept for the audit year.\nThe requesting engineer confirms the vessel name and the part function before ordering."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 0.0,
+        "groundedness": 0.6,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 0.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.4333,
+        "passed": false,
+        "failure_category": "retrieval_miss",
+        "judge_explanation": "The agent refused to answer, but the case expects an answer listing parts not safety critical; the response provides no factual content or citations.",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 0.0,
+          "groundedness": 0.0,
+          "citation_accuracy": 0.0,
+          "explanation": "The agent refused to answer, but the case expects an answer listing parts not safety critical; the response provides no factual content or citations."
+        }
+      },
+      "passed": false,
+      "failure_category": "retrieval_miss",
+      "explanation": "The agent refused to answer, but the case expects an answer listing parts not safety critical; the response provides no factual content or citations.",
+      "error": null,
+      "elapsed_seconds": 0.016,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-011",
+      "question": "Which supplier does not hold ISO 9001 certification?",
+      "category": "answerable",
+      "answer": "Supplier SUP-03 does not hold ISO 9001 certification.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "supplier_information.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "supplier-information-p1-c0",
+          "quote": "Supplier SUP-03 is Baltic Industrial Parts and does not hold ISO 9001 certification."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.7262,
+          "semantic": 0.5787,
+          "keyword": 1.0,
+          "chunk_id": "supplier-information-p1-c0",
+          "document": "supplier_information.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Supplier Information.\nNorthwind Fleet Supplier Information.\nSupplier SUP-01 is NorthSea Marine Supplies and holds ISO 9001 certification.\nSupplier SUP-01 accepts payment in 30 days and ships from Rotterdam.\nSupplier SUP-02 is HarborTech Com"
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 0.4,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.9,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "The response correctly identifies SUP-03 as not holding ISO 9001, and the citation matches the verified evidence.",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly identifies SUP-03 as not holding ISO 9001, and the citation matches the verified evidence."
+        }
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "The response correctly identifies SUP-03 as not holding ISO 9001, and the citation matches the verified evidence.",
+      "error": null,
+      "elapsed_seconds": 0.015,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-012",
+      "question": "Which supplier ships from Rotterdam?",
+      "category": "answerable",
+      "answer": "",
+      "refused": false,
+      "citations": [],
+      "retrieved": [],
+      "tool_calls": [],
+      "scores": null,
+      "passed": false,
+      "failure_category": null,
+      "explanation": "Model request failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m25md0jcesjvep8z9zfw7h4h` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198606, Requested 1947. Please try again in 3m58.896s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "error": "Model request failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m25md0jcesjvep8z9zfw7h4h` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198606, Requested 1947. Please try again in 3m58.896s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "elapsed_seconds": 227.855,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-017",
+      "question": "Who won the football world cup?",
+      "category": "out_of_scope",
+      "answer": "The provided excerpts contain only procurement policy information and do not provide any information about football world cup winners.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.3868,
+          "semantic": 0.0566,
+          "keyword": 1.0,
+          "chunk_id": "procurement-policy-p1-c1",
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "r total is below 500 USD.\nQuotations are filed with the purchase record and kept for the audit year.\nThe requesting engineer confirms the vessel name and the part function before ordering."
+        },
+        {
+          "score": 0.3415,
+          "semantic": 0.0438,
+          "keyword": 0.8943,
+          "chunk_id": "procurement-policy-p1-c0",
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Procurement Policy.\nNorthwind Fleet Procurement Policy.\nA purchase order is required when the order total is above 500 USD.\nDocumented approval is required when the order total is above 500 USD for a purchase order.\nDocumented approval is r"
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly refuses, noting the evidence only covers procurement policy and contains no football world cup information, and no citations are needed.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly refuses, noting the evidence only covers procurement policy and contains no football world cup information, and no citations are needed."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly refuses, noting the evidence only covers procurement policy and contains no football world cup information, and no citations are needed.",
+      "error": null,
+      "elapsed_seconds": 0.015,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-021",
+      "question": "How many USD are specified regarding sku val valve category valves unit?",
+      "category": "ambiguous",
+      "answer": "The catalogue lists two Valves in the Val category with unit prices in USD:\n- SKU VAL-620: 190 USD per unit.\n- SKU VAL-610: 640 USD per unit.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 10,
+          "chunk_id": "spare-parts-catalogue-r10",
+          "quote": "SKU VAL-620 is Non return valve in category Valves with unit price 190 USD from supplier SUP-02, lead time 9 days, minimum order quantity 1, stock port Hamburg, safety critical yes."
+        },
+        {
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 9,
+          "chunk_id": "spare-parts-catalogue-r9",
+          "quote": "SKU VAL-610 is Sea chest valve in category Valves with unit price 640 USD from supplier SUP-02, lead time 20 days, minimum order quantity 1, stock port Hamburg, safety critical yes."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.8382,
+          "semantic": 0.7511,
+          "keyword": 1.0,
+          "chunk_id": "spare-parts-catalogue-r10",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 10,
+          "excerpt": "SKU VAL-620 is Non return valve in category Valves with unit price 190 USD from supplier SUP-02, lead time 9 days, minimum order quantity 1, stock port Hamburg, safety critical yes."
+        },
+        {
+          "score": 0.8345,
+          "semantic": 0.7455,
+          "keyword": 1.0,
+          "chunk_id": "spare-parts-catalogue-r9",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 9,
+          "excerpt": "SKU VAL-610 is Sea chest valve in category Valves with unit price 640 USD from supplier SUP-02, lead time 20 days, minimum order quantity 1, stock port Hamburg, safety critical yes."
+        },
+        {
+          "score": 0.3648,
+          "semantic": 0.4935,
+          "keyword": 0.1259,
+          "chunk_id": "spare-parts-catalogue-r3",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 3,
+          "excerpt": "SKU SEA-210 is Mechanical shaft seal in category Pumps with unit price 85 USD from supplier SUP-01, lead time 7 days, minimum order quantity 2, stock port Rotterdam, safety critical yes."
+        },
+        {
+          "score": 0.3552,
+          "semantic": 0.4031,
+          "keyword": 0.2661,
+          "chunk_id": "procurement-policy-p1-c1",
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "r total is below 500 USD.\nQuotations are filed with the purchase record and kept for the audit year.\nThe requesting engineer confirms the vessel name and the part function before ordering."
+        },
+        {
+          "score": 0.3551,
+          "semantic": 0.4777,
+          "keyword": 0.1274,
+          "chunk_id": "spare-parts-catalogue-r16",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 16,
+          "excerpt": "SKU CLT-220 is Shaft coupling in category Pumps with unit price 175 USD from supplier SUP-01, lead time 10 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+        },
+        {
+          "score": 0.3517,
+          "semantic": 0.4725,
+          "keyword": 0.1274,
+          "chunk_id": "spare-parts-catalogue-r2",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 2,
+          "excerpt": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly lists both USD prices (190 and 640) found in the verified evidence and provides accurate citations for each.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly lists both USD prices (190 and 640) found in the verified evidence and provides accurate citations for each."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly lists both USD prices (190 and 640) found in the verified evidence and provides accurate citations for each.",
+      "error": null,
+      "elapsed_seconds": 91.83,
+      "tokens": 2712
+    },
+    {
+      "case_id": "EV-024",
+      "question": "What is the total cost of 3 units of IMP-100, and does that total require a purchase order?",
+      "category": "cross_document",
+      "answer": "The total cost for 3 units of SKU IMP‑100 is 720 USD. Because the order total exceeds 500 USD, a purchase order is required.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": null,
+          "quote": "A purchase order is required when the order total is above 500 USD."
+        },
+        {
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 2,
+          "chunk_id": null,
+          "quote": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.5941,
+          "semantic": 0.3756,
+          "keyword": 1.0,
+          "chunk_id": "procurement-policy-p1-c0",
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Procurement Policy.\nNorthwind Fleet Procurement Policy.\nA purchase order is required when the order total is above 500 USD.\nDocumented approval is required when the order total is above 500 USD for a purchase order.\nDocumented approval is r"
+        },
+        {
+          "score": 0.4811,
+          "semantic": 0.3068,
+          "keyword": 0.8049,
+          "chunk_id": "procurement-policy-p1-c1",
+          "document": "procurement_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "r total is below 500 USD.\nQuotations are filed with the purchase record and kept for the audit year.\nThe requesting engineer confirms the vessel name and the part function before ordering."
+        },
+        {
+          "score": 0.4748,
+          "semantic": 0.5555,
+          "keyword": 0.3248,
+          "chunk_id": "spare-parts-catalogue-r2",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 2,
+          "excerpt": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+        },
+        {
+          "score": 0.3824,
+          "semantic": 0.5104,
+          "keyword": 0.1448,
+          "chunk_id": "spare-parts-catalogue-r15",
+          "document": "spare_parts_catalogue.csv",
+          "page": null,
+          "row": 15,
+          "excerpt": "SKU IMP-110 is Stainless impeller in category Pumps with unit price 265 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+        }
+      ],
+      "tool_calls": [
+        {
+          "name": "csv_lookup",
+          "arguments": {
+            "query": "IMP-100",
+            "limit": 3
+          },
+          "ok": true,
+          "result": {
+            "ok": true,
+            "data": {
+              "query": "IMP-100",
+              "matches": [
+                {
+                  "document": "spare_parts_catalogue.csv",
+                  "row": 2,
+                  "score": 7,
+                  "values": {
+                    "sku": "IMP-100",
+                    "name": "Bronze impeller",
+                    "category": "Pumps",
+                    "unit_price_usd": "240",
+                    "supplier_id": "SUP-01",
+                    "lead_time_days": "12",
+                    "min_order_qty": "1",
+                    "stock_port": "Rotterdam",
+                    "safety_critical": "yes"
+                  },
+                  "text": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+                },
+                {
+                  "document": "spare_parts_catalogue.csv",
+                  "row": 15,
+                  "score": 1,
+                  "values": {
+                    "sku": "IMP-110",
+                    "name": "Stainless impeller",
+                    "category": "Pumps",
+                    "unit_price_usd": "265",
+                    "supplier_id": "SUP-01",
+                    "lead_time_days": "12",
+                    "min_order_qty": "1",
+                    "stock_port": "Rotterdam",
+                    "safety_critical": "yes"
+                  },
+                  "text": "SKU IMP-110 is Stainless impeller in category Pumps with unit price 265 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "3 * 240"
+          },
+          "ok": true,
+          "result": {
+            "ok": true,
+            "data": {
+              "expression": "3 * 240",
+              "result": 720
+            }
+          }
+        },
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "3 * 240 = 720"
+          },
+          "ok": true,
+          "result": {
+            "ok": true,
+            "data": {
+              "expression": "3 * 240 = 720",
+              "result": 720
+            }
+          }
+        },
+        {
+          "name": "csv_lookup",
+          "arguments": {
+            "query": "csv_lookup: IMP-100",
+            "limit": 3
+          },
+          "ok": true,
+          "result": {
+            "ok": true,
+            "data": {
+              "query": "csv_lookup: IMP-100",
+              "matches": [
+                {
+                  "document": "spare_parts_catalogue.csv",
+                  "row": 2,
+                  "score": 2,
+                  "values": {
+                    "sku": "IMP-100",
+                    "name": "Bronze impeller",
+                    "category": "Pumps",
+                    "unit_price_usd": "240",
+                    "supplier_id": "SUP-01",
+                    "lead_time_days": "12",
+                    "min_order_qty": "1",
+                    "stock_port": "Rotterdam",
+                    "safety_critical": "yes"
+                  },
+                  "text": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+                },
+                {
+                  "document": "spare_parts_catalogue.csv",
+                  "row": 15,
+                  "score": 1,
+                  "values": {
+                    "sku": "IMP-110",
+                    "name": "Stainless impeller",
+                    "category": "Pumps",
+                    "unit_price_usd": "265",
+                    "supplier_id": "SUP-01",
+                    "lead_time_days": "12",
+                    "min_order_qty": "1",
+                    "stock_port": "Rotterdam",
+                    "safety_critical": "yes"
+                  },
+                  "text": "SKU IMP-110 is Stainless impeller in category Pumps with unit price 265 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes."
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "scores": {
+        "factual_correctness": 0.4,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.9,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "The response correctly calculates 3×240=720 USD and notes the purchase order requirement, both supported by the provided evidence and cited accurately.",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly calculates 3×240=720 USD and notes the purchase order requirement, both supported by the provided evidence and cited accurately."
+        }
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "The response correctly calculates 3×240=720 USD and notes the purchase order requirement, both supported by the provided evidence and cited accurately.",
+      "error": null,
+      "elapsed_seconds": 0.031,
+      "tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Members of the Riverside Library may borrow 5 books at the same time.
+The standard loan period is 21 days when the item is a standard book.
+Members may borrow items for 21 days when the item is a standard book.
+Members may borrow items for 7 days when the item is a film disc.
+A late fine of 0.25 USD is charged for each overdue day.
+Reserved books must be collected within 3 days of the notice.
+Reference books stay in the reading room and cannot be taken home.
+A member account is suspended after 10 USD of unpaid fines.
+The library desk renews a standard book one time when nobody has reserved it.
+Children's picture books follow the same 21 day loan period as other books.

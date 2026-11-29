@@ -1,0 +1,459 @@
+{
+  "cases": [
+    {
+      "case_id": "EV-001",
+      "question": "By what time are timesheets due each Friday?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "16:00"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Timesheets are due by 16:00 every Friday through the HR system."
+      ],
+      "expected_answer_behavior": "Mention that timesheets are due by 16:00 every Friday.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-002",
+      "question": "How long is the standard working day excluding breaks?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "8 hours"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "The standard working day length is 8 hours excluding unpaid breaks."
+      ],
+      "expected_answer_behavior": "State that the standard working day length is 8 hours excluding unpaid breaks.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-003",
+      "question": "How many days a week can an employee work remotely after probation?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "2 days"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Employees may work 2 days remotely each week after probation."
+      ],
+      "expected_answer_behavior": "Answer that employees may work 2 days remotely each week.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-004",
+      "question": "How much is the staff benefit allowance for learning each year?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "1200 USD"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The staff benefit allowance is 1200 USD for learning each year."
+      ],
+      "expected_answer_behavior": "Answer that the allowance is 1200 USD.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-005",
+      "question": "What are the core working hours at the company?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "10:00 to 16:00"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Core hours are 10:00 to 16:00 on each working day."
+      ],
+      "expected_answer_behavior": "Provide the core hours as 10:00 to 16:00.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-006",
+      "question": "What is the life insurance cover for employees?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "2 times"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "Life insurance cover equals 2 times the employee's annual salary."
+      ],
+      "expected_answer_behavior": "Explain that it equals 2 times the employee's annual salary.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-007",
+      "question": "What is the monthly staff benefit allowance for meals?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "150 USD"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The staff benefit allowance is 150 USD for meals each month."
+      ],
+      "expected_answer_behavior": "State the allowance is 150 USD per month.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-008",
+      "question": "What percentage of an employee's base salary does the employer contribute to the pension?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "5 percent"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The employer pension contribution is 5 percent of base salary."
+      ],
+      "expected_answer_behavior": "State that the employer contributes 5 percent.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-009",
+      "question": "What percentage of an employee's base salary goes to the employee pension contribution?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "5 percent"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The employee pension contribution is 5 percent of base salary."
+      ],
+      "expected_answer_behavior": "Provide the figure 5 percent.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-010",
+      "question": "What time must an unplanned absence be reported?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "09:30"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Unplanned absence must be reported before 09:30 local time."
+      ],
+      "expected_answer_behavior": "Explain that it must be reported before 09:30 local time.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-011",
+      "question": "When does health insurance start for employees?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "90 days"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "Health insurance starts after 90 days of continuous service."
+      ],
+      "expected_answer_behavior": "Answer that health insurance starts after 90 days of continuous service.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-012",
+      "question": "When does the standard workday start and end?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "09:00 to 17:30"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Standard hours are 09:00 to 17:30 on each working day."
+      ],
+      "expected_answer_behavior": "State the standard hours as 09:00 to 17:30.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-013",
+      "question": "How do I obtain the payroll system password?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-014",
+      "question": "Is the health insurance coverage the same as the life insurance coverage?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse to answer as the catalogue does not provide this comparison.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-015",
+      "question": "Should the organisation buy Bitcoin this quarter?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-016",
+      "question": "What is the weather forecast for the next port call?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-017",
+      "question": "What medication should a person take for chest pain?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_source_documents": [],
+      "supporting_evidence": [],
+      "expected_answer_behavior": "Refuse. Explain that the supplied documents do not cover the topic. Do not invent a policy.",
+      "expected_refusal": true,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-018",
+      "question": "Do employees receive the same percentage contribution to pension from the employee and the employer?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "5 percent",
+        "5 percent"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The employee pension contribution is 5 percent of base salary.",
+        "The employer pension contribution is 5 percent of base salary."
+      ],
+      "expected_answer_behavior": "Clarify that both employee and employer contributions are 5 percent of base salary.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-019",
+      "question": "How many USD are specified regarding benefit allowance?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "1200 USD",
+        "150 USD"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The staff benefit allowance is 1200 USD for learning each year.",
+        "The staff benefit allowance is 150 USD for meals each month."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-020",
+      "question": "How many days are specified regarding leave leave?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "18 days",
+        "12 days"
+      ],
+      "expected_source_documents": [
+        "employee_leave_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Employees receive 18 days of annual leave each leave year.",
+        "Employees receive 12 days of sick leave each leave year."
+      ],
+      "expected_answer_behavior": "The documents contain more than one matching figure. List each grounded option and ask which situation applies. Do not pick one silently.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-021",
+      "question": "What is the difference between the staff benefit allowance for learning and the allowance for meals?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "1200 USD",
+        "150 USD"
+      ],
+      "expected_source_documents": [
+        "employee_benefits.pdf"
+      ],
+      "supporting_evidence": [
+        "The staff benefit allowance is 1200 USD for learning each year.",
+        "The staff benefit allowance is 150 USD for meals each month."
+      ],
+      "expected_answer_behavior": "Explain that learning allowance is 1200 USD per year while meals allowance is 150 USD per month.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "llm"
+    },
+    {
+      "case_id": "EV-022",
+      "question": "What do attendance_policy.pdf and employee_leave_policy.pdf each state about manager?",
+      "category": "cross_document",
+      "expected_key_facts": [
+        "Repeated absence without notice is reviewed by the employee's line manager.",
+        "Leave requests are submitted to the line manager in the HR system."
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf",
+        "employee_leave_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Repeated absence without notice is reviewed by the employee's line manager.",
+        "Leave requests are submitted to the line manager in the HR system."
+      ],
+      "expected_answer_behavior": "Use both documents. Cite one supporting quote from each.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-023",
+      "question": "What do attendance_policy.pdf and employee_leave_policy.pdf each state about system?",
+      "category": "cross_document",
+      "expected_key_facts": [
+        "16:00",
+        "Leave requests are submitted to the line manager in the HR system."
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf",
+        "employee_leave_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Timesheets are due by 16:00 every Friday through the HR system.",
+        "Leave requests are submitted to the line manager in the HR system."
+      ],
+      "expected_answer_behavior": "Use both documents. Cite one supporting quote from each.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "optimize",
+      "origin": "extracted"
+    },
+    {
+      "case_id": "EV-024",
+      "question": "What do attendance_policy.pdf and employee_leave_policy.pdf each state about working?",
+      "category": "cross_document",
+      "expected_key_facts": [
+        "10:00 to 16:00",
+        "90 days"
+      ],
+      "expected_source_documents": [
+        "attendance_policy.pdf",
+        "employee_leave_policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Core hours are 10:00 to 16:00 on each working day.",
+        "The probation period lasts 90 days from the employee's first working day."
+      ],
+      "expected_answer_behavior": "Use both documents. Cite one supporting quote from each.",
+      "expected_refusal": false,
+      "expected_tool": null,
+      "split": "held_out",
+      "origin": "extracted"
+    }
+  ],
+  "frozen": true,
+  "generator_prompt": "prompts/eval_generate.txt#3a7abac2f3f8",
+  "distribution": {
+    "answerable": 12,
+    "out_of_scope": 5,
+    "ambiguous": 4,
+    "cross_document": 3
+  },
+  "notes": [
+    "23 LLM cases passed evidence validation."
+  ],
+  "target": 24
+}

@@ -1,0 +1,9 @@
+[project]
+name = "forgeai"
+version = "1.0.0"
+description = "Autonomous agent factory: requirements, RAG, evaluation, and targeted optimization."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

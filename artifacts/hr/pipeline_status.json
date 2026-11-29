@@ -1,0 +1,45 @@
+{
+  "stages": [
+    {
+      "stage": "documents",
+      "detail": "Loaded 3 documents.",
+      "elapsed_seconds": 0.113
+    },
+    {
+      "stage": "requirements",
+      "detail": "Requirements and groundability were saved.",
+      "elapsed_seconds": 0.131
+    },
+    {
+      "stage": "agent",
+      "detail": "Drafted HRPolicyAssistant with tools ['none'].",
+      "elapsed_seconds": 19.709
+    },
+    {
+      "stage": "evaluation_set",
+      "detail": "Frozen 24 evaluation cases.",
+      "elapsed_seconds": 19.837
+    },
+    {
+      "stage": "index",
+      "detail": "Index contains 4 chunks.",
+      "elapsed_seconds": 19.919
+    },
+    {
+      "stage": "optimize",
+      "detail": "Stopped: no_improvement.",
+      "elapsed_seconds": 250.803
+    },
+    {
+      "stage": "held_out",
+      "detail": "Held-out pass rate 1.0.",
+      "elapsed_seconds": 287.455
+    },
+    {
+      "stage": "report",
+      "detail": "Scorecard and report were written from executed cases.",
+      "elapsed_seconds": 287.458
+    }
+  ],
+  "output": "D:\\github\\ForgeAI\\artifacts\\hr"
+}

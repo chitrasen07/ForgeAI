@@ -1,0 +1,9 @@
+Write three realistic internal policy documents for a fictional company, Northwind Maritime Services. The documents are employee leave, attendance, and benefits. Use plain ASCII prose. Each policy fact that an agent should be able to retrieve must be its own sentence of at least 40 characters, with an explicit number or time.
+
+Leave policy must state: 18 days of annual leave each leave year; 12 days of sick leave each leave year; 26 weeks of maternity leave for each qualifying event; 2 weeks of paternity leave for each qualifying event; maximum carryover of 5 days; 10 days of notice for annual leave longer than 3 days; a 90 day probation period during which annual leave cannot be taken; 8 public holidays in addition to annual leave.
+
+Attendance policy must state: core hours 10:00 to 16:00; standard hours 09:00 to 17:30; 2 remote days each week after probation; no remote work during probation; three late arrivals in a month cause a written warning; unplanned absence reported before 09:30; timesheets due by 16:00 Friday; an 8 hour working day.
+
+Benefits policy must state: health insurance after 90 days; no health insurance during probation; employee pension contribution 5 percent; employer pension contribution 5 percent; learning benefit 1200 USD each year; meal benefit 150 USD each month; life insurance of 2 times salary; 4 counselling sessions each year.
+
+Use parallel sentence patterns so annual and sick leave are easy to confuse, and likewise maternity and paternity, the two benefit allowances, and core versus standard hours. Repeat the word probation in each document with a different restriction. Do not mention medication, weather, forecasts, passwords, football, criminal matters, lawsuits, bitcoin, or home addresses.

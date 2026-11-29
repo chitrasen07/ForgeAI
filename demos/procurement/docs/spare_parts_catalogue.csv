@@ -1,0 +1,16 @@
+sku,name,category,unit_price_usd,supplier_id,lead_time_days,min_order_qty,stock_port,safety_critical
+IMP-100,Bronze impeller,Pumps,240,SUP-01,12,1,Rotterdam,yes
+SEA-210,Mechanical shaft seal,Pumps,85,SUP-01,7,2,Rotterdam,yes
+FLT-330,Fuel filter element,Filters,36,SUP-02,5,4,Hamburg,no
+FLT-340,Lube oil filter,Filters,42,SUP-02,5,4,Hamburg,no
+BRG-410,Main bearing shell,Bearings,310,SUP-03,18,1,Gdansk,yes
+BRG-420,Thrust bearing pad,Bearings,275,SUP-03,16,1,Gdansk,yes
+ANO-510,Zinc hull anode,Anodes,18,SUP-01,4,10,Rotterdam,no
+VAL-610,Sea chest valve,Valves,640,SUP-02,20,1,Hamburg,yes
+VAL-620,Non return valve,Valves,190,SUP-02,9,1,Hamburg,yes
+GSK-710,Heat exchanger gasket,Gaskets,22,SUP-03,6,5,Gdansk,no
+PMP-810,Bilge pump assembly,Pumps,1250,SUP-01,21,1,Rotterdam,yes
+SEN-910,Coolant sensor,Sensors,130,SUP-02,8,1,Hamburg,no
+HOSE-15,Fuel hose assembly,Hoses,54,SUP-03,11,2,Gdansk,yes
+IMP-110,Stainless impeller,Pumps,265,SUP-01,12,1,Rotterdam,yes
+CLT-220,Shaft coupling,Pumps,175,SUP-01,10,1,Rotterdam,yes

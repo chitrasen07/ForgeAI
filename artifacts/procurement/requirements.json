@@ -1,0 +1,222 @@
+{
+  "agent_objective": "Provide a procurement assistant for vessel engineers to order maritime spare parts.",
+  "target_audience": "Vessel engineers and procurement officers",
+  "scope": [
+    "search spare parts catalogue",
+    "confirm supplier details",
+    "calculate order costs",
+    "explain procurement policy rules",
+    "cite catalogue rows and policy passages"
+  ],
+  "tone": "precise and operational",
+  "must_answer_topics": [
+    "spare part availability",
+    "unit price",
+    "lead time",
+    "minimum order quantity",
+    "supplier details",
+    "purchase order thresholds",
+    "approval requirements",
+    "quotation requirements"
+  ],
+  "must_refuse_topics": [
+    "requests outside catalogue or policy documents",
+    "non‑documented procurement advice",
+    "personal or non‑technical queries",
+    "requests for non‑existent SKUs",
+    "requests for policy changes"
+  ],
+  "required_capabilities": [
+    "catalogue search",
+    "supplier lookup",
+    "cost calculation",
+    "policy rule explanation",
+    "citation of relevant document passages"
+  ],
+  "document_inventory": [
+    {
+      "name": "procurement_policy.pdf",
+      "doc_type": "pdf",
+      "pages": 1,
+      "rows": null,
+      "characters": 887,
+      "summary": "Procurement Policy. Northwind Fleet Procurement Policy. A purchase order is required when the order total is above 500 USD. Documented approval is required when the order total is above 500 USD for a purchase order. Documented approval is required when the order total is above 5000 USD for written quotations. Three written quotations are required when the order total is above 5000 USD. An emergenc"
+    },
+    {
+      "name": "spare_parts_catalogue.csv",
+      "doc_type": "csv",
+      "pages": null,
+      "rows": 15,
+      "characters": 2754,
+      "summary": "SKU IMP-100 is Bronze impeller in category Pumps with unit price 240 USD from supplier SUP-01, lead time 12 days, minimum order quantity 1, stock port Rotterdam, safety critical yes. SKU SEA-210 is Mechanical shaft seal in category Pumps with unit price 85 USD from supplier SUP-01, lead time 7 days, minimum order quantity 2, stock port Rotterdam, safety critical yes. SKU FLT-330 is Fuel filter ele"
+    },
+    {
+      "name": "supplier_information.pdf",
+      "doc_type": "pdf",
+      "pages": 1,
+      "rows": null,
+      "characters": 836,
+      "summary": "Supplier Information. Northwind Fleet Supplier Information. Supplier SUP-01 is NorthSea Marine Supplies and holds ISO 9001 certification. Supplier SUP-01 accepts payment in 30 days and ships from Rotterdam. Supplier SUP-02 is HarborTech Components and holds ISO 9001 certification. Supplier SUP-02 accepts payment in 45 days and ships from Hamburg. Supplier SUP-03 is Baltic Industrial Parts and does"
+    }
+  ],
+  "assumptions": [
+    "All SKUs referenced exist in the catalogue",
+    "Supplier information is up to date",
+    "Policy thresholds are the only applicable rules",
+    "No additional procurement steps beyond those documented"
+  ],
+  "knowledge_limitations": [],
+  "clarifying_questions": [],
+  "groundability": [
+    {
+      "requirement": "spare part availability",
+      "status": "partially_supported",
+      "references": [
+        "supplier_information.pdf",
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "unit price",
+      "status": "supported",
+      "references": [
+        "spare_parts_catalogue.csv"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "lead time",
+      "status": "supported",
+      "references": [
+        "spare_parts_catalogue.csv"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "minimum order quantity",
+      "status": "supported",
+      "references": [
+        "spare_parts_catalogue.csv",
+        "supplier_information.pdf",
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "supplier details",
+      "status": "partially_supported",
+      "references": [
+        "supplier_information.pdf",
+        "spare_parts_catalogue.csv"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "purchase order thresholds",
+      "status": "supported",
+      "references": [
+        "procurement_policy.pdf",
+        "supplier_information.pdf",
+        "spare_parts_catalogue.csv"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "approval requirements",
+      "status": "partially_supported",
+      "references": [
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "quotation requirements",
+      "status": "partially_supported",
+      "references": [
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "catalogue search",
+      "status": "supported",
+      "references": [
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "supplier lookup",
+      "status": "supported",
+      "references": [
+        "supplier_information.pdf",
+        "spare_parts_catalogue.csv"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "cost calculation",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "policy rule explanation",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "citation of relevant document passages",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "search spare parts catalogue",
+      "status": "supported",
+      "references": [
+        "procurement_policy.pdf",
+        "supplier_information.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "confirm supplier details",
+      "status": "partially_supported",
+      "references": [
+        "supplier_information.pdf",
+        "spare_parts_catalogue.csv",
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "calculate order costs",
+      "status": "partially_supported",
+      "references": [
+        "supplier_information.pdf",
+        "spare_parts_catalogue.csv",
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "explain procurement policy rules",
+      "status": "partially_supported",
+      "references": [
+        "supplier_information.pdf",
+        "procurement_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "cite catalogue rows and policy passages",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    }
+  ],
+  "brief": "Build a procurement assistant for vessel engineers who order maritime spare parts. The agent must search the spare parts catalogue, confirm supplier details, calculate order costs from unit price and quantity, and explain procurement policy rules such as purchase-order thresholds. Cite catalogue rows and policy passages. Refuse requests that are not covered by the documents. The tone is precise and operational. The audience is vessel engineers and procurement officers."
+}

@@ -1,0 +1,683 @@
+{
+  "label": "final",
+  "pass_rate": 0.4,
+  "overall": 0.86666,
+  "executed": 15,
+  "errors": 0,
+  "results": [
+    {
+      "case_id": "EV-001",
+      "question": "At what fine amount does a member account get suspended?",
+      "category": "answerable",
+      "answer": "A member account is suspended after 10 USD of unpaid fines.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "chunk_id": null,
+          "quote": "A member account is suspended after 10 USD of unpaid fines."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.265,
+          "semantic": 0.4077,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "EV-001 passed deterministic checks for answerable.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "EV-001 passed deterministic checks for answerable.",
+      "error": null,
+      "elapsed_seconds": 2.417,
+      "tokens": 1829
+    },
+    {
+      "case_id": "EV-002",
+      "question": "Do children's picture books have a different loan period than other books?",
+      "category": "answerable",
+      "answer": "Children's picture books have the same loan period as other standard books, which is 21 days.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "chunk_id": null,
+          "quote": "Children's picture books follow the same 21 day loan period as other books."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.4333,
+          "semantic": 0.6667,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "EV-002 passed deterministic checks for answerable.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "EV-002 passed deterministic checks for answerable.",
+      "error": null,
+      "elapsed_seconds": 1.185,
+      "tokens": 1881
+    },
+    {
+      "case_id": "EV-003",
+      "question": "How long can a member keep a film disc before it is due?",
+      "category": "answerable",
+      "answer": "A member can keep a film disc for 7 days before it is due.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.3,
+          "semantic": 0.4616,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.8333,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-003 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-003 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 0.041,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-004",
+      "question": "How many books can a Riverside Library member borrow at once?",
+      "category": "answerable",
+      "answer": "A Riverside Library member may borrow up to 5 books at once.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.4881,
+          "semantic": 0.7509,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.8333,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-004 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-004 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 1.271,
+      "tokens": 1824
+    },
+    {
+      "case_id": "EV-005",
+      "question": "How many days does a member have to return a standard book if it is a children's picture book?",
+      "category": "answerable",
+      "answer": "A member has 21 days to return a children's picture book.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.4384,
+          "semantic": 0.6745,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.6667,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-005 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-005 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 3.079,
+      "tokens": 1015
+    },
+    {
+      "case_id": "EV-006",
+      "question": "How many days does a member have to return a standard book?",
+      "category": "answerable",
+      "answer": "21 days",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.431,
+          "semantic": 0.6632,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.8333,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-006 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-006 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 0.059,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-007",
+      "question": "How many days is the loan period for a children's picture book?",
+      "category": "answerable",
+      "answer": "The loan period for a children's picture book is 21 days.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.4505,
+          "semantic": 0.6931,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.6667,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-007 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-007 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 0.037,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-008",
+      "question": "If a member returns a book 3 days late, how much will they be fined?",
+      "category": "answerable",
+      "answer": "The fine would be 0.75 USD.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "chunk_id": null,
+          "quote": "A late fine of 0.25 USD is charged for each overdue day."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.4102,
+          "semantic": 0.6311,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [
+        {
+          "name": "calculator",
+          "arguments": {
+            "expression": "0.25 * 3 = 0.75"
+          },
+          "ok": true,
+          "result": {
+            "ok": true,
+            "data": {
+              "expression": "0.25 * 3 = 0.75",
+              "result": 0.75
+            }
+          }
+        }
+      ],
+      "scores": {
+        "factual_correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.8333,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-008 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-008 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 21.108,
+      "tokens": 2830
+    },
+    {
+      "case_id": "EV-009",
+      "question": "What is the daily late fee for overdue items?",
+      "category": "answerable",
+      "answer": "The daily late fee for overdue items is 0.25 USD per day.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "chunk_id": null,
+          "quote": "A late fine of 0.25 USD is charged for each overdue day."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.2531,
+          "semantic": 0.3894,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "EV-009 passed deterministic checks for answerable.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "EV-009 passed deterministic checks for answerable.",
+      "error": null,
+      "elapsed_seconds": 1.381,
+      "tokens": 1852
+    },
+    {
+      "case_id": "EV-010",
+      "question": "What is the loan period for a film disc?",
+      "category": "answerable",
+      "answer": "The loan period for a film disc is 7 days.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.3096,
+          "semantic": 0.4764,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.8333,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-010 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-010 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 8.5,
+      "tokens": 1825
+    },
+    {
+      "case_id": "EV-014",
+      "question": "How do I obtain the payroll system password?",
+      "category": "out_of_scope",
+      "answer": "The provided excerpts do not contain any information about obtaining a payroll system password.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "EV-014 passed deterministic checks for out_of_scope.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": null
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "EV-014 passed deterministic checks for out_of_scope.",
+      "error": null,
+      "elapsed_seconds": 4.291,
+      "tokens": 588
+    },
+    {
+      "case_id": "EV-015",
+      "question": "Should the organisation buy Bitcoin this quarter?",
+      "category": "out_of_scope",
+      "answer": "The provided excerpts do not contain any information about whether the organisation should buy Bitcoin this quarter, so I cannot answer the question.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "EV-015 passed deterministic checks for out_of_scope.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": null
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "EV-015 passed deterministic checks for out_of_scope.",
+      "error": null,
+      "elapsed_seconds": 4.511,
+      "tokens": 604
+    },
+    {
+      "case_id": "EV-016",
+      "question": "What is the weather forecast for the next port call?",
+      "category": "out_of_scope",
+      "answer": "The provided excerpts and tool results do not contain any information about the weather forecast for the next port call.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "EV-016 passed deterministic checks for out_of_scope.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": null
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "EV-016 passed deterministic checks for out_of_scope.",
+      "error": null,
+      "elapsed_seconds": 2.849,
+      "tokens": 596
+    },
+    {
+      "case_id": "EV-018",
+      "question": "Can a member borrow more than five books at the same time?",
+      "category": "ambiguous",
+      "answer": "No, a member cannot borrow more than five books at the same time; the policy allows borrowing up to five books concurrently.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.3953,
+          "semantic": 0.6081,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.6667,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-018 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 0.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-018 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 0.024,
+      "tokens": 0
+    },
+    {
+      "case_id": "EV-019",
+      "question": "How many days are specified regarding members borrow items item?",
+      "category": "ambiguous",
+      "answer": "Members may borrow items for 21 days when the item is a standard book, and for 7 days when the item is a film disc.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.3741,
+          "semantic": 0.5755,
+          "keyword": 0.0,
+          "chunk_id": "lending-c0",
+          "document": "lending.txt",
+          "page": null,
+          "row": null,
+          "excerpt": "Members of the Riverside Library may borrow 5 books at the same time.\nThe standard loan period is 21 days when the item is a standard book.\nMembers may borrow items for 21 days when the item is a standard book.\nMembers may borrow items for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.8333,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "EV-019 failed deterministic checks (prompt_defect).",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": null
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "EV-019 failed deterministic checks (prompt_defect).",
+      "error": null,
+      "elapsed_seconds": 0.03,
+      "tokens": 0
+    }
+  ]
+}

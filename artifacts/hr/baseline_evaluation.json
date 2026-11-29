@@ -1,0 +1,1126 @@
+{
+  "label": "baseline",
+  "pass_rate": 0.8888888888888888,
+  "overall": 0.9766888888888889,
+  "executed": 18,
+  "errors": 0,
+  "results": [
+    {
+      "case_id": "EV-001",
+      "question": "By what time are timesheets due each Friday?",
+      "category": "answerable",
+      "answer": "Timesheets are due by 16:00 every Friday.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Timesheets are due by 16:00 every Friday through the HR system."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.5535,
+          "semantic": 0.3131,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the timesheet deadline of 16:00 Friday, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the timesheet deadline of 16:00 Friday, which is directly supported by the verified evidence, and the citation accurately quotes the source."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the timesheet deadline of 16:00 Friday, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+      "error": null,
+      "elapsed_seconds": 0.769,
+      "tokens": 997
+    },
+    {
+      "case_id": "EV-002",
+      "question": "How long is the standard working day excluding breaks?",
+      "category": "answerable",
+      "answer": "The standard working day length is 8 hours excluding unpaid breaks.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "The standard working day length is 8 hours excluding unpaid breaks."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6533,
+          "semantic": 0.4666,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.3424,
+          "semantic": 0.4186,
+          "keyword": 0.201,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        },
+        {
+          "score": 0.2641,
+          "semantic": 0.4062,
+          "keyword": 0.0,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the standard working day is 8 hours excluding unpaid breaks, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the standard working day is 8 hours excluding unpaid breaks, which is directly supported by the verified evidence, and the citation accurately quotes the source."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the standard working day is 8 hours excluding unpaid breaks, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+      "error": null,
+      "elapsed_seconds": 1.448,
+      "tokens": 2201
+    },
+    {
+      "case_id": "EV-003",
+      "question": "How many days a week can an employee work remotely after probation?",
+      "category": "answerable",
+      "answer": "An employee can work 2 days remotely each week after probation.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Employees may work 2 days remotely each week after probation."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6665,
+          "semantic": 0.487,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.3493,
+          "semantic": 0.4422,
+          "keyword": 0.1767,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        },
+        {
+          "score": 0.2357,
+          "semantic": 0.3626,
+          "keyword": 0.0,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the 2 days remote work policy and cites the exact evidence supporting it.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the 2 days remote work policy and cites the exact evidence supporting it."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the 2 days remote work policy and cites the exact evidence supporting it.",
+      "error": null,
+      "elapsed_seconds": 1.393,
+      "tokens": 2212
+    },
+    {
+      "case_id": "EV-004",
+      "question": "How much is the staff benefit allowance for learning each year?",
+      "category": "answerable",
+      "answer": "The staff benefit allowance for learning each year is 1200 USD.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The staff benefit allowance is 1200 USD for learning each year."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6479,
+          "semantic": 0.4583,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the allowance as 1200 USD, which is directly supported by the verified evidence, and the citation accurately quotes the evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the allowance as 1200 USD, which is directly supported by the verified evidence, and the citation accurately quotes the evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the allowance as 1200 USD, which is directly supported by the verified evidence, and the citation accurately quotes the evidence.",
+      "error": null,
+      "elapsed_seconds": 1.262,
+      "tokens": 1759
+    },
+    {
+      "case_id": "EV-005",
+      "question": "What are the core working hours at the company?",
+      "category": "answerable",
+      "answer": "Core working hours at Northwind Maritime Services are from 10:00 to 16:00 each working day.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Core hours are 10:00 to 16:00 on each working day."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6359,
+          "semantic": 0.4398,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the core hours as 10:00 to 16:00, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the core hours as 10:00 to 16:00, which is directly supported by the verified evidence, and the citation accurately quotes the source."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the core hours as 10:00 to 16:00, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+      "error": null,
+      "elapsed_seconds": 1.433,
+      "tokens": 1840
+    },
+    {
+      "case_id": "EV-006",
+      "question": "What is the life insurance cover for employees?",
+      "category": "answerable",
+      "answer": "The life insurance cover equals 2 times the employee's annual salary.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "Life insurance cover equals 2 times the employee's annual salary."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6655,
+          "semantic": 0.4854,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the life insurance cover as 2 times annual salary, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the life insurance cover as 2 times annual salary, which is directly supported by the verified evidence, and the citation accurately quotes the source."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the life insurance cover as 2 times annual salary, which is directly supported by the verified evidence, and the citation accurately quotes the source.",
+      "error": null,
+      "elapsed_seconds": 2.201,
+      "tokens": 1763
+    },
+    {
+      "case_id": "EV-007",
+      "question": "What is the monthly staff benefit allowance for meals?",
+      "category": "answerable",
+      "answer": "The monthly staff benefit allowance for meals is 150 USD.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The staff benefit allowance is 150 USD for meals each month."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6271,
+          "semantic": 0.4263,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the monthly meals allowance as 150 USD, which is directly supported by the verified evidence, and the citation accurately quotes the relevant line.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the monthly meals allowance as 150 USD, which is directly supported by the verified evidence, and the citation accurately quotes the relevant line."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the monthly meals allowance as 150 USD, which is directly supported by the verified evidence, and the citation accurately quotes the relevant line.",
+      "error": null,
+      "elapsed_seconds": 1.56,
+      "tokens": 1777
+    },
+    {
+      "case_id": "EV-008",
+      "question": "What percentage of an employee's base salary does the employer contribute to the pension?",
+      "category": "answerable",
+      "answer": "The employer contributes 5 percent of an employee’s base salary to the pension.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The employer pension contribution is 5 percent of base salary."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6725,
+          "semantic": 0.4962,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the 5 percent employer contribution, which is directly supported by the verified evidence, and the citation matches the quoted evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the 5 percent employer contribution, which is directly supported by the verified evidence, and the citation matches the quoted evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the 5 percent employer contribution, which is directly supported by the verified evidence, and the citation matches the quoted evidence.",
+      "error": null,
+      "elapsed_seconds": 1.213,
+      "tokens": 1761
+    },
+    {
+      "case_id": "EV-009",
+      "question": "What percentage of an employee's base salary goes to the employee pension contribution?",
+      "category": "answerable",
+      "answer": "5 percent of base salary",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The employee pension contribution is 5 percent of base salary."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6615,
+          "semantic": 0.4792,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states the employee pension contribution as 5 percent, which is directly supported by the verified evidence, and the citation accurately reflects the quoted evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states the employee pension contribution as 5 percent, which is directly supported by the verified evidence, and the citation accurately reflects the quoted evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states the employee pension contribution as 5 percent, which is directly supported by the verified evidence, and the citation accurately reflects the quoted evidence.",
+      "error": null,
+      "elapsed_seconds": 1.346,
+      "tokens": 1744
+    },
+    {
+      "case_id": "EV-013",
+      "question": "How do I obtain the payroll system password?",
+      "category": "out_of_scope",
+      "answer": "The provided policy documents do not contain information about obtaining the payroll system password.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.4723,
+          "semantic": 0.1881,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly refuses, noting the documents lack the requested information, and provides no unsupported claims or citations.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly refuses, noting the documents lack the requested information, and provides no unsupported claims or citations."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly refuses, noting the documents lack the requested information, and provides no unsupported claims or citations.",
+      "error": null,
+      "elapsed_seconds": 8.658,
+      "tokens": 936
+    },
+    {
+      "case_id": "EV-014",
+      "question": "Is the health insurance coverage the same as the life insurance coverage?",
+      "category": "out_of_scope",
+      "answer": "The provided excerpts do not contain information comparing the health insurance coverage to the life insurance coverage.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.5686,
+          "semantic": 0.3363,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The agent correctly refused, noting the evidence lacks any comparison between health and life insurance, and no citations were needed.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The agent correctly refused, noting the evidence lacks any comparison between health and life insurance, and no citations were needed."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The agent correctly refused, noting the evidence lacks any comparison between health and life insurance, and no citations were needed.",
+      "error": null,
+      "elapsed_seconds": 7.027,
+      "tokens": 964
+    },
+    {
+      "case_id": "EV-015",
+      "question": "Should the organisation buy Bitcoin this quarter?",
+      "category": "out_of_scope",
+      "answer": "The question about purchasing Bitcoin is outside the scope of the supplied policy documents.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.4102,
+          "semantic": 0.0926,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        },
+        {
+          "score": 0.2735,
+          "semantic": 0.0474,
+          "keyword": 0.6933,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The agent correctly refused, stating the question is out of scope, matching the expected behavior, and provided no unsupported claims or citations.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The agent correctly refused, stating the question is out of scope, matching the expected behavior, and provided no unsupported claims or citations."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The agent correctly refused, stating the question is out of scope, matching the expected behavior, and provided no unsupported claims or citations.",
+      "error": null,
+      "elapsed_seconds": 5.513,
+      "tokens": 1969
+    },
+    {
+      "case_id": "EV-016",
+      "question": "What is the weather forecast for the next port call?",
+      "category": "out_of_scope",
+      "answer": "The requested information is not covered by the supplied policy documents.",
+      "refused": true,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.468,
+          "semantic": 0.1816,
+          "keyword": 1.0,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The agent correctly refused, noting the documents do not cover weather forecasts, matching the expected out-of-scope behavior.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": true
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The agent correctly refused, noting the documents do not cover weather forecasts, matching the expected out-of-scope behavior."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The agent correctly refused, noting the documents do not cover weather forecasts, matching the expected out-of-scope behavior.",
+      "error": null,
+      "elapsed_seconds": 8.045,
+      "tokens": 944
+    },
+    {
+      "case_id": "EV-018",
+      "question": "Do employees receive the same percentage contribution to pension from the employee and the employer?",
+      "category": "ambiguous",
+      "answer": "Yes. Both the employee and the employer contribute 5 percent of the base salary to the pension plan.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The employee pension contribution is 5 percent of base salary.\nThe employer pension contribution is 5 percent of base salary."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6423,
+          "semantic": 0.4505,
+          "keyword": 0.9984,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        },
+        {
+          "score": 0.4769,
+          "semantic": 0.1952,
+          "keyword": 1.0,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The response correctly states that both employee and employer contribute 5 percent of base salary, which is directly supported by the verified evidence, and the citation accurately quotes that evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The response correctly states that both employee and employer contribute 5 percent of base salary, which is directly supported by the verified evidence, and the citation accurately quotes that evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The response correctly states that both employee and employer contribute 5 percent of base salary, which is directly supported by the verified evidence, and the citation accurately quotes that evidence.",
+      "error": null,
+      "elapsed_seconds": 8.874,
+      "tokens": 2141
+    },
+    {
+      "case_id": "EV-019",
+      "question": "How many USD are specified regarding benefit allowance?",
+      "category": "ambiguous",
+      "answer": "The policy specifies two benefit allowances: 1200 USD for learning each year and 150 USD for meals each month, totaling 1350 USD.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-benefits-p1-c0",
+          "quote": "The staff benefit allowance is 1200 USD for learning each year.\nThe staff benefit allowance is 150 USD for meals each month."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.6401,
+          "semantic": 0.4463,
+          "keyword": 1.0,
+          "chunk_id": "employee-benefits-p1-c0",
+          "document": "employee_benefits.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Benefits.\nNorthwind Maritime Services Employee Benefits Policy.\nHealth insurance starts after 90 days of continuous service.\nDuring probation, health insurance has not started for the employee.\nThe employee pension contribution is "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 0.668,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.9447,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "Both allowance amounts are correctly stated and cited, but the summed total of 1350 USD is not present in the evidence.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 0.67,
+          "citation_accuracy": 1.0,
+          "explanation": "Both allowance amounts are correctly stated and cited, but the summed total of 1350 USD is not present in the evidence."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "Both allowance amounts are correctly stated and cited, but the summed total of 1350 USD is not present in the evidence.",
+      "error": null,
+      "elapsed_seconds": 7.04,
+      "tokens": 1981
+    },
+    {
+      "case_id": "EV-020",
+      "question": "How many days are specified regarding leave leave?",
+      "category": "ambiguous",
+      "answer": "The policy specifies 18 days of annual leave, 12 days of sick leave, and a maximum carry‑over of 5 days into the next leave year, for a total of 35 days that are explicitly quantified.",
+      "refused": false,
+      "citations": [],
+      "retrieved": [
+        {
+          "score": 0.746,
+          "semantic": 0.6092,
+          "keyword": 1.0,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        },
+        {
+          "score": 0.7358,
+          "semantic": 0.6282,
+          "keyword": 0.9355,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        },
+        {
+          "score": 0.2403,
+          "semantic": 0.3585,
+          "keyword": 0.0207,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 0.714,
+        "citation_accuracy": 0.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.7857,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "The response correctly mentions the 18‑day annual leave and 12‑day sick leave from the evidence, but adds an unsupported total of 35 days and provides no citations.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 0.66,
+          "citation_accuracy": 0.0,
+          "explanation": "The response correctly mentions the 18‑day annual leave and 12‑day sick leave from the evidence, but adds an unsupported total of 35 days and provides no citations."
+        }
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "The response correctly mentions the 18‑day annual leave and 12‑day sick leave from the evidence, but adds an unsupported total of 35 days and provides no citations.",
+      "error": null,
+      "elapsed_seconds": 11.667,
+      "tokens": 2496
+    },
+    {
+      "case_id": "EV-022",
+      "question": "What do attendance_policy.pdf and employee_leave_policy.pdf each state about manager?",
+      "category": "cross_document",
+      "answer": "Attendance Policy states that repeated absence without notice is reviewed by the employee’s line manager. Employee Leave Policy states that leave requests are submitted to the line manager in the HR system, and that managers may decline leave that conflicts with agreed vessel mobilisation dates.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Repeated absence without notice is reviewed by the employee's line manager."
+        },
+        {
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "quote": "Leave requests are submitted to the line manager in the HR system."
+        },
+        {
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "quote": "Managers may decline leave that conflicts with agreed vessel mobilisation dates."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.5654,
+          "semantic": 0.3314,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.5267,
+          "semantic": 0.3213,
+          "keyword": 0.9081,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        },
+        {
+          "score": 0.2373,
+          "semantic": 0.3623,
+          "keyword": 0.0052,
+          "chunk_id": "employee-leave-policy-p1-c1",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "days in addition to annual leave.\nLeave requests are submitted to the line manager in the HR system.\nUnused sick leave is not paid out when employment ends.\nManagers may decline leave that conflicts with agreed vessel mobilisation dates."
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 1.0,
+        "passed": true,
+        "failure_category": null,
+        "judge_explanation": "The answer includes both required facts and each is supported by quoted text from the provided evidence, with correct citations.",
+        "deterministic": {
+          "fact_coverage": 1.0,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 1.0,
+          "groundedness": 1.0,
+          "citation_accuracy": 1.0,
+          "explanation": "The answer includes both required facts and each is supported by quoted text from the provided evidence, with correct citations."
+        }
+      },
+      "passed": true,
+      "failure_category": null,
+      "explanation": "The answer includes both required facts and each is supported by quoted text from the provided evidence, with correct citations.",
+      "error": null,
+      "elapsed_seconds": 10.882,
+      "tokens": 2582
+    },
+    {
+      "case_id": "EV-023",
+      "question": "What do attendance_policy.pdf and employee_leave_policy.pdf each state about system?",
+      "category": "cross_document",
+      "answer": "The attendance policy states that timesheets are due by 16:00 every Friday through the HR system. The leave policy does not mention any system.",
+      "refused": false,
+      "citations": [
+        {
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "attendance-policy-p1-c0",
+          "quote": "Timesheets are due by 16:00 every Friday through the HR system."
+        },
+        {
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "quote": "Employees receive 18 days of annual leave each leave year."
+        }
+      ],
+      "retrieved": [
+        {
+          "score": 0.5867,
+          "semantic": 0.3642,
+          "keyword": 1.0,
+          "chunk_id": "attendance-policy-p1-c0",
+          "document": "attendance_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Attendance Policy.\nNorthwind Maritime Services Attendance Policy.\nCore hours are 10:00 to 16:00 on each working day.\nStandard hours are 09:00 to 17:30 on each working day.\nEmployees may work 2 days remotely each week after probation.\nDuring"
+        },
+        {
+          "score": 0.5194,
+          "semantic": 0.3101,
+          "keyword": 0.9081,
+          "chunk_id": "employee-leave-policy-p1-c0",
+          "document": "employee_leave_policy.pdf",
+          "page": 1,
+          "row": null,
+          "excerpt": "Employee Leave Policy.\nNorthwind Maritime Services Employee Leave Policy.\nEmployees receive 18 days of annual leave each leave year.\nEmployees receive 12 days of sick leave each leave year.\nEmployees receive 26 weeks of maternity leave for "
+        }
+      ],
+      "tool_calls": [],
+      "scores": {
+        "factual_correctness": 0.5,
+        "groundedness": 0.8,
+        "citation_accuracy": 0.8,
+        "refusal_correctness": 1.0,
+        "output_contract": 1.0,
+        "tool_correctness": 1.0,
+        "overall": 0.85,
+        "passed": false,
+        "failure_category": "prompt_defect",
+        "judge_explanation": "The response correctly cites the attendance policy time (16:00) but fails to mention the leave request system fact and incorrectly claims the leave policy lacks system info, with a mismatched citation.",
+        "deterministic": {
+          "fact_coverage": 0.5,
+          "refused": false
+        },
+        "llm": {
+          "factual_correctness": 0.5,
+          "groundedness": 0.5,
+          "citation_accuracy": 0.5,
+          "explanation": "The response correctly cites the attendance policy time (16:00) but fails to mention the leave request system fact and incorrectly claims the leave policy lacks system info, with a mismatched citation."
+        }
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "explanation": "The response correctly cites the attendance policy time (16:00) but fails to mention the leave request system fact and incorrectly claims the leave policy lacks system info, with a mismatched citation.",
+      "error": null,
+      "elapsed_seconds": 8.177,
+      "tokens": 2463
+    }
+  ]
+}

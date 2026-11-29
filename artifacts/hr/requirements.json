@@ -1,0 +1,170 @@
+{
+  "agent_objective": "Provide HR policy information to Northwind Maritime Services employees and managers",
+  "target_audience": "Employees and their managers",
+  "scope": [
+    "Answer questions about leave, attendance, and employee benefits",
+    "Provide policy citations",
+    "Maintain professional tone",
+    "Refuse unsupported or disallowed topics"
+  ],
+  "tone": "Clear and professional",
+  "must_answer_topics": [
+    "leave entitlements",
+    "attendance rules",
+    "remote work policy",
+    "health insurance eligibility",
+    "pension contributions",
+    "learning allowance"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "medical advice",
+    "salary negotiations",
+    "visa questions",
+    "any topic not covered by the supplied policies"
+  ],
+  "required_capabilities": [
+    "cite policy name and location",
+    "interpret policy excerpts",
+    "provide concise answers",
+    "refuse unsupported requests"
+  ],
+  "document_inventory": [
+    {
+      "name": "attendance_policy.pdf",
+      "doc_type": "pdf",
+      "pages": 1,
+      "rows": null,
+      "characters": 713,
+      "summary": "Attendance Policy. Northwind Maritime Services Attendance Policy. Core hours are 10:00 to 16:00 on each working day. Standard hours are 09:00 to 17:30 on each working day. Employees may work 2 days remotely each week after probation. During probation, remote work is not permitted for any employee. Three late arrivals in one calendar month result in a written warning. Unplanned absence must be repo"
+    },
+    {
+      "name": "employee_benefits.pdf",
+      "doc_type": "pdf",
+      "pages": 1,
+      "rows": null,
+      "characters": 730,
+      "summary": "Employee Benefits. Northwind Maritime Services Employee Benefits Policy. Health insurance starts after 90 days of continuous service. During probation, health insurance has not started for the employee. The employee pension contribution is 5 percent of base salary. The employer pension contribution is 5 percent of base salary. The staff benefit allowance is 1200 USD for learning each year. The sta"
+    },
+    {
+      "name": "employee_leave_policy.pdf",
+      "doc_type": "pdf",
+      "pages": 1,
+      "rows": null,
+      "characters": 892,
+      "summary": "Employee Leave Policy. Northwind Maritime Services Employee Leave Policy. Employees receive 18 days of annual leave each leave year. Employees receive 12 days of sick leave each leave year. Employees receive 26 weeks of maternity leave for each qualifying event. Employees receive 2 weeks of paternity leave for each qualifying event. The maximum annual leave carryover is 5 days into the next leave "
+    }
+  ],
+  "assumptions": [
+    "Probation period is defined as the first 90 days of continuous service",
+    "Remote work policy applies only after probation",
+    "Late arrival policy applies to calendar month",
+    "Carryover of annual leave limited to 5 days",
+    "Maternity and paternity leave are per qualifying event"
+  ],
+  "knowledge_limitations": [],
+  "clarifying_questions": [],
+  "groundability": [
+    {
+      "requirement": "leave entitlements",
+      "status": "partially_supported",
+      "references": [
+        "employee_leave_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "attendance rules",
+      "status": "partially_supported",
+      "references": [
+        "attendance_policy.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "remote work policy",
+      "status": "supported",
+      "references": [
+        "attendance_policy.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "health insurance eligibility",
+      "status": "supported",
+      "references": [
+        "employee_benefits.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "pension contributions",
+      "status": "supported",
+      "references": [
+        "employee_benefits.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "learning allowance",
+      "status": "supported",
+      "references": [
+        "employee_benefits.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "cite policy name and location",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "interpret policy excerpts",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "provide concise answers",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "refuse unsupported requests",
+      "status": "supported",
+      "references": [
+        "employee_leave_policy.pdf"
+      ],
+      "explanation": "Matching terminology was found in the supplied documents."
+    },
+    {
+      "requirement": "Answer questions about leave, attendance, and employee benefits",
+      "status": "partially_supported",
+      "references": [
+        "employee_benefits.pdf"
+      ],
+      "explanation": "Only part of the requirement's terminology appears in the supplied documents."
+    },
+    {
+      "requirement": "Provide policy citations",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "Maintain professional tone",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    },
+    {
+      "requirement": "Refuse unsupported or disallowed topics",
+      "status": "unsupported",
+      "references": [],
+      "explanation": "The supplied documents do not contain this requirement. The agent must treat it as a limitation."
+    }
+  ],
+  "brief": "Build an HR policy assistant for employees of Northwind Maritime Services. The agent answers questions about leave, attendance, and employee benefits using only the supplied policy documents. It must cite the policy name and location. It should refuse legal advice, medical advice, salary negotiations, visa questions, and any topic the documents do not cover. The tone is clear and professional. The audience is employees and their managers."
+}

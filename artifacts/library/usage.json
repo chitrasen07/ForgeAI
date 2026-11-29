@@ -1,0 +1,50 @@
+{
+  "prompt_tokens": 6738,
+  "completion_tokens": 969,
+  "total_tokens": 7707,
+  "calls": 33,
+  "cached_calls": 25,
+  "fallback_count": 8,
+  "fallbacks": [
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    },
+    {
+      "from": "openai/gpt-oss-20b",
+      "to": "openai/gpt-oss-120b",
+      "reason": "daily_quota"
+    }
+  ]
+}
